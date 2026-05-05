@@ -1,0 +1,7 @@
+C:\Users\ASUS\OneDrive\Escritorio\Trabajo_Final_Programacion\Proyecto_2026\Proyecto_2026\bin\Debug\Proyecto_2026.exe.config
+C:\Users\ASUS\OneDrive\Escritorio\Trabajo_Final_Programacion\Proyecto_2026\Proyecto_2026\bin\Debug\Proyecto_2026.exe
+C:\Users\ASUS\OneDrive\Escritorio\Trabajo_Final_Programacion\Proyecto_2026\Proyecto_2026\bin\Debug\Proyecto_2026.pdb
+C:\Users\ASUS\OneDrive\Escritorio\Trabajo_Final_Programacion\Proyecto_2026\Proyecto_2026\obj\Debug\Proyecto_2026.csproj.AssemblyReference.cache
+C:\Users\ASUS\OneDrive\Escritorio\Trabajo_Final_Programacion\Proyecto_2026\Proyecto_2026\obj\Debug\Proyecto_2026.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\OneDrive\Escritorio\Trabajo_Final_Programacion\Proyecto_2026\Proyecto_2026\obj\Debug\Proyecto_2026.exe
+C:\Users\ASUS\OneDrive\Escritorio\Trabajo_Final_Programacion\Proyecto_2026\Proyecto_2026\obj\Debug\Proyecto_2026.pdb

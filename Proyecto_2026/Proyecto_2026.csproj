@@ -43,6 +43,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="EercicioD.cs" />
+    <Compile Include="Ejercicio B.cs" />
+    <Compile Include="EjercicioA.cs" />
+    <Compile Include="EjercicioC.cs" />
+    <Compile Include="EjercicioE.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
